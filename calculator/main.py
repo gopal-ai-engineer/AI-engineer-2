@@ -20,6 +20,7 @@ def main():
     print("Subtraction of 'a' and 'b':  ", cal.subtract(a, b))
     print("Multiplication of 'a' and 'b':  ", cal.multiplication(a, b))
     print("Division of 'a' and 'b':  ", cal.division(a, b))
-
+    print("Power of 'a' and 'b':  ", cal.power(a, b))
+    print("Remainder of 'a' and 'b':  ", cal.remainder(a, b))
 if __name__ == '__main__':
     main()
