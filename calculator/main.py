@@ -18,7 +18,8 @@ def main():
 
     print("Addition of 'a' and 'b':  "  , cal.addition(a, b))
     print("Subtraction of 'a' and 'b':  ", cal.subtract(a, b))
-    
+    print("Multiplication of 'a' and 'b':  ", cal.multiplication(a, b))
+    print("Division of 'a' and 'b':  ", cal.division(a, b))
 
 if __name__ == '__main__':
     main()
